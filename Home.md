@@ -32,9 +32,13 @@ Hosts:
 - PC x86 Arquitecture / Linux distributions.
 - ...
 
-The Development Environment is the other project posted here: the "ETBeans".
-Embedded Multi Tool Chain
+The Development Environment used for the USB2_IOT is the other project posted here:
+the "ETBeans", "Embedded Multi Tool Chains for the NetBeans IDE".
+This project is basically a well structured, easy and documented procedures (and some plug-in) to incorporate in a NetBeans environment, diverse tool chains for each platform of Slave boards and Host machines/OSs.
+The NetBeans is an multiplatform-multilanguaje Open Source IDE, mantained by ORACLE.
+The tools chains are GCC/GNU, appropiate to each porting according to the microprocessor core.
 
+The binaries of USB2_IOT Host's side (Dynamic Libraries) can be used to develop any application with any IDE/Language, capable to perform dynamic calls to that libraries (.dll or .so).
 
 
 
