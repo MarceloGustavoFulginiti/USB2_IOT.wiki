@@ -18,7 +18,7 @@ Depending of the hardware, latency can be improved in sucessive releases of USB2
 Therefore, this system is to provide a real world access for Applications implemented with common tools and running in common machines, but not in a Real-Time basis (or zero/very low, predictable/constant latency).
 However this is sufficient for lots of actual applications or hobbies or prototiping phases.
 
-The project will grow slowly incorporating different Host's OSs and Slave's models.
+The project will grow step-by-step incorporating different Host's OSs and Slave's models.
 The first tentative list is:
 
 Slave Boards:
@@ -39,10 +39,6 @@ The NetBeans is an multiplatform-multilanguaje Open Source IDE, mantained by ORA
 The tools chains are GCC/GNU, appropiate to each porting according to the microprocessor core.
 
 The binaries of USB2_IOT Host's side (Dynamic Libraries) can be used to develop any application with any IDE/Language, capable to perform dynamic calls to that libraries (.dll or .so).
-
-
-
-
 
 
 
