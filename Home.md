@@ -1,18 +1,44 @@
 # _**Universal Slave Boards USB Input/Output of Things**_
 ### (Open Source License mode is not decided yet, all rights are reserved).
 
-This proyect consists of a package of portable Firmware Libraries in C/C++, cross-compiled to several commercial (and DIY) microcontroller based boards (mentioned as "Slave" board).
+This proyect consists of a portable Firmware Libraries in C/C++, cross-compiled to several commercial (and DIY) microcontroller based boards (mentioned as "Slave" board).
 On the other hand an API library (static and dynamic) is also provided for Windows and Linux for de "Host" machine that runs a real world access application.
 
-The aim is to provide to standard Host Machines (as PCs, Portable Devices, etc, with Windows or Linux OSs) several kinds of hardware I/O electrical interfaces to the real world (PWMs, Ins, Outs, I2C, SPI, Serial, etc) of sensors and actuators.
+The aim is to provide to standard and common Host Machines (as PCs, Portable Devices, etc, with Windows or Linux OSs) several kinds of hardware I/O electrical interfaces to interconnect the real world (PWMs, Ins, Outs, I2C, SPI, Serial, etc) for sensors and actuators.
 
-The link between the Host and the Slave board is one (or several) standard USB interface.
-The access form the application (running in the Host) to the electrical I/Os provided for the Slave board is totally transparent, across a well defined and structured C/C++ API.
+The link between the Host machine and the Slave board is one (or several) standard USB interface.
+The access form the application (running in the Host) to the electrical I/Os provided by the Slave board is totally transparent, across a well defined and structured C/C++ API, composed by simple primitives to actuate over the Slave's hardware and initialization of mandatory hardware's parameters (microcontroller's peripherals).
 
 Diferent brands and types of Slave boards and microcontrollers are totally transparent for the API and the application.
-Each resource of same type is managed in the same way, of course considering the physical and functional limitations in each case (i.e. one board could provide SPI @1MHz and other boards could provide SPI @10MHz).
+Each hardware resource of same type is managed in the same way, of course considering the physical and functional limitations in each case (i.e. one board could provide SPI @1MHz and other boards could provide SPI @10MHz).
 
-Of course the first question to arrive in our minds, is how about the latency time from an order executed at the API (i.e. a primitive to performa an OutX = ON) and the actual electrical transition from 0V to 5V at the physical pin in the Slave board.
+Of course the first question to arrive in our minds, is how about the latency time from an order executed at the Host's API layer (i.e. a primitive to performa an OutX = ON) and the actual electrical transition from 0V to 5V at the physical pin in the Slave board.
+Depending of the hardware, latency can be improved in sucessive releases of USB2_IOT.
 
 Therefore, this system is to provide a real world access for Applications implemented with common tools and running in common machines, but not in a Real-Time basis (or zero/very low, predictable/constant latency).
 However this is sufficient for lots of actual applications or hobbies or prototiping phases.
+
+The project will grow slowly incorporating different Host's OSs and Slave's models.
+The first tentative list is:
+
+Slave Boards:
+- Arduino AVR 8 bits.
+- Arduino SAM 32 bits (32 bits ARM Cortex core).
+- Arduino Compatible PIC32 (32 bits MIPS core).
+- ...
+
+Hosts:
+- PC x86 Arquitecture / Windows 7/10.
+- PC x86 Arquitecture / Linux distributions.
+- ...
+
+The Development Environment is the other project posted here: the "ETBeans".
+Embedded Multi Tool Chain
+
+
+
+
+
+
+
+
