@@ -21,10 +21,11 @@ However this is sufficient for lots of actual applications or hobbies or prototi
 The project will grow step-by-step incorporating different Host's OSs and Slave's models.
 The first tentative list is:
 
-Slave Boards:
-- Arduino AVR 8 bits.
-- Arduino SAM 32 bits (32 bits ARM Cortex core).
-- Arduino Compatible PIC32 (32 bits MIPS core).
+Slave Boards (with USB interface):
+- Arduino AVR (Atmel's 8 bits Microcontroller).
+- Arduino SAM (Atmel's 32 bits ARM Cortex Microcontroller).
+- Arduino Compatible PIC32 (Microchip's 32 bits MIPS Microcontroller).
+- Arduino Compatible LPC (NXP's 32 bits ARM Cortex Microcontroller).
 - ...
 
 Hosts:
