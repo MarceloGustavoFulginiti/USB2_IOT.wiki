@@ -6,7 +6,7 @@ On the other hand an API library (static and dynamic) is also provided for Windo
 
 The aim is to provide to standard Host Machines (as PCs, Portable Devices, etc, with Windows or Linux OSs) several kinds of hardware I/O electrical interfaces to the real world (PWMs, Ins, Outs, I2C, SPI, Serial, etc) of sensors and actuators.
 
-The link between the Host and de Slave board is one (or several) standard USB interface.
+The link between the Host and the Slave board is one (or several) standard USB interface.
 The access form the application (running in the Host) to the electrical I/Os provided for the Slave board is totally transparent, across a well defined and structured C/C++ API.
 
 Diferent brands and types of Slave boards and microcontrollers are totally transparent for the API and the application.
